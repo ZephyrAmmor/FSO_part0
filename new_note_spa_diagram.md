@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -8,3 +9,4 @@ sequenceDiagram
     server-->>browser: {{"message": "note created" }}
     Note left of server: Server Sends 201 created status code
     deactivate server
+```
